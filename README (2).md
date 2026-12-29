@@ -134,7 +134,7 @@ report/    full report (PDF and Word)
 
 ## How to run
 
-Requires MATLAB R2019b or later. No extra toolboxes are used. Run the scripts in `heat-exchanger-lmtd-matlab/src/` in this order:
+Requires MATLAB R2026a or later. No extra toolboxes are used. Run the scripts in `heat-exchanger-lmtd-matlab/src/` in this order:
 
 | Step | Script | What it does |
 |---|---|---|
